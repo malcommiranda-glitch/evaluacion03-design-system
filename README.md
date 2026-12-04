@@ -5,7 +5,7 @@
 ![DTCG](https://img.shields.io/badge/DTCG-2025.10-6E40C9)
 ![Estado](https://img.shields.io/badge/estado-completado-2E7D32)
 
-Sistema de diseño para la aplicación de reservas médicas **SaludTec**: auditoría del prototipo inicial, variables (*design tokens*), componentes accesibles (`Button`, `Input`, `Card`) y la pantalla de prueba `"Reservar cita"`. Curso *Diseño de Interfaces de Programación Avanzado* · Tecsup · Ciclo V · Alumno: **Miranda**.
+Sistema de diseño para la aplicación de reservas médicas **SaludTec**: auditoría del prototipo inicial, variables (*design tokens*), componentes accesibles (`Button`, `Input`, `Card`) y la pantalla de prueba `"Reservar cita"`. Curso *Diseño de Interfaces de Programación Avanzado* · Tecsup · Ciclo II · Alumno: **Miranda**.
 
 ## Tabla de contenidos
 1. [Enlace a Figma](#enlace-a-figma)

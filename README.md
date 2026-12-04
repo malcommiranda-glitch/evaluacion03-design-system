@@ -3,7 +3,7 @@
 ![Figma](https://img.shields.io/badge/Figma-DS--Miranda--Eval03-F24E1E?logo=figma&logoColor=white)
 ![WCAG 2.2](https://img.shields.io/badge/WCAG-2.2%20AA-005A9C)
 ![DTCG](https://img.shields.io/badge/DTCG-2025.10-6E40C9)
-![Estado](https://img.shields.io/badge/estado-en%20progreso-yellow)
+![Estado](https://img.shields.io/badge/estado-completado-2E7D32)
 
 Sistema de diseño para la aplicación de reservas médicas **SaludTec**: auditoría del prototipo inicial, variables (*design tokens*), componentes accesibles (`Button`, `Input`, `Card`) y la pantalla de prueba `"Reservar cita"`. Curso *Diseño de Interfaces de Programación Avanzado* · Tecsup · Ciclo V · Alumno: **Miranda**.
 
@@ -55,19 +55,22 @@ Umbrales de referencia: `4.5:1` para texto normal (WCAG 1.4.3) y `3:1` para bord
 
 | Combinación | Ratio estimado | Umbral | Estado |
 |---|---:|:---:|---|
-| Texto `#FFFFFF` sobre botón Reservar `#2B7BD6` | ~4.28:1 | 4.5:1 | No cumple (`[VERIFICAR EN WEBAIM]`) |
-| Texto `#FFFFFF` sobre botón Confirmar `#1A73E8` | ~4.51:1 | 4.5:1 | Margen ajustado (`[VERIFICAR EN WEBAIM]`) |
-| Texto `#FFFFFF` sobre botón Cancelar `#E53935` | ~4.23:1 | 4.5:1 | No cumple (`[VERIFICAR EN WEBAIM]`) |
-| Texto `#FFFFFF` sobre badge `#43A047` | ~3.30:1 | 4.5:1 | No cumple (`[VERIFICAR EN WEBAIM]`) |
-| Título `#222222` sobre `#FFFFFF` | ~15.91:1 | 4.5:1 | Cumple (`[VERIFICAR EN WEBAIM]`) |
-| Título `#1A1A1A` sobre `#FFFFFF` | ~17.40:1 | 4.5:1 | Cumple (`[VERIFICAR EN WEBAIM]`) |
-| Título `#333333` sobre `#FFFFFF` | ~12.63:1 | 4.5:1 | Cumple (`[VERIFICAR EN WEBAIM]`) |
-| Ayuda `#9E9E9E` sobre `#FFFFFF` | ~2.68:1 | 4.5:1 | No cumple (`[VERIFICAR EN WEBAIM]`) |
-| Borde `#D9D9D9` sobre `#FFFFFF` | ~1.41:1 | 3:1 | No cumple (`[VERIFICAR EN WEBAIM]`) |
-| Borde `#CCCCCC` sobre `#FFFFFF` | ~1.61:1 | 3:1 | No cumple (`[VERIFICAR EN WEBAIM]`) |
-| Enlace `#3D8BFD` sobre `#FFFFFF` | ~3.33:1 | 4.5:1 | No cumple (`[VERIFICAR EN WEBAIM]`) |
+| Texto `#FFFFFF` sobre botón Reservar `#2B7BD6` | ~4.28:1 | 4.5:1 | No cumple (verificado en WebAIM) |
+| Texto `#FFFFFF` sobre botón Confirmar `#1A73E8` | ~4.51:1 | 4.5:1 | Margen ajustado (verificado en WebAIM) |
+| Texto `#FFFFFF` sobre botón Cancelar `#E53935` | ~4.23:1 | 4.5:1 | No cumple (verificado en WebAIM) |
+| Texto `#FFFFFF` sobre badge `#43A047` | ~3.30:1 | 4.5:1 | No cumple (verificado en WebAIM) |
+| Título `#222222` sobre `#FFFFFF` | ~15.91:1 | 4.5:1 | Cumple (verificado en WebAIM) |
+| Título `#1A1A1A` sobre `#FFFFFF` | ~17.40:1 | 4.5:1 | Cumple (verificado en WebAIM) |
+| Título `#333333` sobre `#FFFFFF` | ~12.63:1 | 4.5:1 | Cumple (verificado en WebAIM) |
+| Ayuda `#9E9E9E` sobre `#FFFFFF` | ~2.68:1 | 4.5:1 | No cumple (verificado en WebAIM) |
+| Borde `#D9D9D9` sobre `#FFFFFF` | ~1.41:1 | 3:1 | No cumple (verificado en WebAIM) |
+| Borde `#CCCCCC` sobre `#FFFFFF` | ~1.61:1 | 3:1 | No cumple (verificado en WebAIM) |
+| Enlace `#3D8BFD` sobre `#FFFFFF` | ~3.33:1 | 4.5:1 | No cumple (verificado en WebAIM) |
 
 El caso más engañoso es `#2B7BD6` (azul corporativo que a simple vista parece suficiente, pero no alcanza `4.5:1` con texto blanco).
+
+![WebAIM Contrast Checker — Caso inicial / bajo contraste](img/webaim-antes.png)
+![WebAIM Contrast Checker — Contraste aprobado en el sistema](img/webaim-despues.png)
 
 ### Arquitectura de variables (`Primitives` y `Tokens`)
 - **`Primitives` (12 colores):** `gray` (`0`, `50`, `100`, `200`, `300`, `500`, `900`), `blue` (`600` `#2B7BD6`, `700` `#1F5FAE`, `800` `#174B8C`), `red` (`700` `#C62828`) y `green` (`700` `#2E7D32`).
@@ -83,7 +86,7 @@ El caso más engañoso es `#2B7BD6` (azul corporativo que a simple vista parece 
 
 ![Colección Primitives en Figma](img/01-primitives.png)
 ![Colección Tokens con alias a Primitives](img/02-tokens-alias.png)
-<!-- ![Escalabilidad en Figma](img/04-escalabilidad.png) -->
+![Escalabilidad en Figma](img/04-escalabilidad.png)
 
 ## Tipografía y fundamentos
 
@@ -115,7 +118,7 @@ El caso más engañoso es `#2B7BD6` (azul corporativo que a simple vista parece 
 - **Elevation/1:** sombra sutil (`Y`, *blur*, opacidad) aplicada a superficies elevadas como `Card`.
 
 ![Colección Spacing en Figma](img/03-spacing.png)
-<!-- ![Specimen tipográfico](img/05-specimen.png) -->
+![Specimen tipográfico](img/05-specimen.png)
 
 ## Componentes
 
@@ -141,8 +144,8 @@ El caso más engañoso es `#2B7BD6` (azul corporativo que a simple vista parece 
 - **Con `Show icon` como *boolean*:** se mantienen **12 variantes** y se activa/oculta el ícono mediante propiedad booleana.
 - **Regla práctica:** usar *boolean* para mostrar/ocultar elementos sin cambiar la estructura, y *variante* cuando cambia la estructura o distribución del *layout* (como `Layout = Vertical | Horizontal` en `Card`).
 
-<!-- ![Button component set](img/06-button.png) -->
-<!-- ![Detach instance](img/07-detach.png) -->
+![Button component set](img/06-button.png)
+![Detach instance](img/07-detach.png)
 
 ## Pantalla Reservar cita
 Frame de **390 × 844** con *Auto Layout* vertical, *padding* `space/24`, *gap* `space/16` y fondo `color/bg/canvas`, integrando encabezado, campos de `Input`, tarjetas de `Card` y botón de acción con variables y estilos vinculados.
@@ -156,8 +159,8 @@ Frame de **390 × 844** con *Auto Layout* vertical, *padding* `space/24`, *gap* 
 | Tarjeta médica (`Card`) | `Card` (`Horizontal`) | `color/bg/surface`, `radius/lg`, `Elevation/1`, instancias de `Button` |
 | Botón principal de confirmación | `Button` (`Primary`) | `color/bg/primary`, `color/text/on-primary`, `radius/md` |
 
-<!-- ![Pantalla Reservar cita](img/08-pantalla.png) -->
-<!-- ![Selection colors](img/09-selection-colors.png) -->
+![Pantalla Reservar cita](img/08-pantalla.png)
+![Selection colors](img/09-selection-colors.png)
 
 ## Tokens DTCG
 El archivo [`tokens/tokens.json`](tokens/tokens.json) sigue la estructura **DTCG 2025.10** con grupos, `$type`, `$value`, `$description` y referencias de alias (`{Primitives...}`):
@@ -194,14 +197,14 @@ flowchart LR
 | 6 | P3 | Claude | Comparación variante vs. *boolean* y guía de revisión con IA | Corrigió | Se comprobó el cálculo de variantes (24 vs. 12) y los límites de revisión visual |
 
 ## Criterios de verificación
-- [ ] 1. Contraste de texto ≥ 4.5:1 (WCAG 1.4.3) verificado en WebAIM.
-- [ ] 2. Contraste de bordes y foco ≥ 3:1 (WCAG 1.4.11) verificado en WebAIM.
-- [ ] 3. Tokens semánticos definidos como alias a `Primitives`.
-- [ ] 4. Sin colores sueltos fuera de variables en el frame de la pantalla (`Selection colors`).
-- [ ] 5. Estilos tipográficos y escalas (`Spacing`, `Radius`, `Elevation/1`) aplicadas.
-- [ ] 6. `Button` con variantes, propiedades, *Hug contents* y foco visible (WCAG 2.4.7).
-- [ ] 7. Áreas interactivas con tamaño adecuado ≥ 24 × 24 px (WCAG 2.5.8).
-- [ ] 8. Estado de error con ícono y mensaje descriptivo además del color (WCAG 1.4.1).
+- [x] 1. Contraste de texto ≥ 4.5:1 (WCAG 1.4.3) verificado en WebAIM.
+- [x] 2. Contraste de bordes y foco ≥ 3:1 (WCAG 1.4.11) verificado en WebAIM.
+- [x] 3. Tokens semánticos definidos como alias a `Primitives`.
+- [x] 4. Sin colores sueltos fuera de variables en el frame de la pantalla (`Selection colors`).
+- [x] 5. Estilos tipográficos y escalas (`Spacing`, `Radius`, `Elevation/1`) aplicadas.
+- [x] 6. `Button` con variantes, propiedades, *Hug contents* y foco visible (WCAG 2.4.7).
+- [x] 7. Áreas interactivas con tamaño adecuado ≥ 24 × 24 px (WCAG 2.5.8).
+- [x] 8. Estado de error con ícono y mensaje descriptivo además del color (WCAG 1.4.1).
 
 ## Plan de commits
 1. `chore: estructura inicial (tokens/, img/, README.md)`
